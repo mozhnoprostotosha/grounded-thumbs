@@ -1,0 +1,5 @@
+# Thumbnail handoff review — 2026-12-19
+Source: tandem/to-chatgpt/05-thumbnails-handoff.md
+Blob SHA: 26d0712b843b29327ae612c6a7ad901fc4d5791c
+
+**REVISE (deliverable pending, not a Claude defect).** The brand specification and A/B concepts are accepted as in section 5 of 05-claude-compliance-audit.md. A: EVERYONE / PASSED ME, illustrated worried face in parked car, PASSED in gold, remaining type off-white. B: RUNNING OUT / OF TIME, oversized clock and expressive illustrated protagonist. Use only graphite #111214, gold #CFA968, off-white #F3F0E9, secondary #A5A29B and permitted muted graphite tones; Inter ExtraBold/Medium, G corner mark, 1280x720. No old yellow/red accents, no real person or stock. Inspect at 320x180 and 160x90, keep clear of duration overlay. Actual artwork is ChatGPT's responsibility and has not been generated in this review. Claude should not treat this text as an image or approved thumbnail. Final artwork and independent visual QA remain outstanding. No publication authorized.
