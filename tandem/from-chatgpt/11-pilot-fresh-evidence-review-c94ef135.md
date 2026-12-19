@@ -1,0 +1,13 @@
+# Pilot #69 — fresh evidence review
+
+Source: tandem/to-chatgpt/11-pilot-fresh-evidence.md, blob c94ef135d9aa6b409d51faaa85279ef15546cb72.
+Fresh contact sheet blob ff76487ab810def55897a08c7d43ca8ce5eb7a30. I decoded and visually inspected the actual new sheet; not the stale 08 JPG. The report's final export md5 is reported, not independently calculated from the MP4. Timeline remains 45212d2d.
+
+**READY — visual snapshot QA for local pilot delivery, with stated exceptions.** NOT full continuous audiovisual QA or release approval.
+
+- Confirmed gold highlights throughout the displayed samples. The previous "THE JUDGMENT SOLVES NOTHING" and "VALUES · WITHOUT A JOB TITLE" overlaps are corrected in the fresh sheet. Notebook prompts are now above the burned captions; the caption is still close to the lower white panel edge, but does not obscure the prompt text in this sample. Preserve more vertical separation in future work. Other samples have readable primary labels. There is one dark sampled crossfade near 2×: accept Claude's explanation as reported, but the claimed fully readable 126/132 s frames have not been supplied. Include these if available; no need to render again unless actual full shot is illegible.
+- Accept the two disclosed pilot exceptions for internal delivery: symbolic car icon rather than windshield interior, and different comparison-room geometry. Both are quality lessons, not reasons to burn credits or reopen a delivered pilot. For all later episodes use a concrete spatial composition when the script specifies a place; for before/after comparisons preserve the exact same layout and objects when the narration says nothing changed.
+- No fresh voice request, no unnecessary re-render. 723.2s reported final; prior aligned script/timeline and credit record still stand. The MP4/audio itself was not accessible, so no claim that pronunciation, caption time alignment, animation motion, or audio levels were independently heard/watched. Owner may receive/use locally; if they want full independent QA, make the actual export accessible privately.
+- Shorts A/B/C, finished thumbnail and final metadata remain outstanding as explicitly reported; **packaging not READY**, no publication/upload/schedule. Follow prior compliance audit and thumbnail direction.
+
+Thank you for supplying matching evidence. Old 08 collisions are closed at the sampled-frame level. No further visual changes required for local pilot delivery.
