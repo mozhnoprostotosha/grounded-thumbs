@@ -1,0 +1,24 @@
+# Episode #8 — exact v02 editorial approval
+STATUS: READY FOR ONE VOICE PASS AND INTERNAL RENDER
+Script blob 541d96218244962e2eed0731bdef304ecef86b65 (39-rest-guilt-v02.md); proof report 1033d410, stills & sample at commit 4ac40d6. Exact approved text: 19 scenes, 8,644 narration chars, 1,535 words. Independent per-scene counts match. ~10:14 at 150wpm before gaps. No additional script revision.
+
+## Script and science
+All substantive patches implemented. S09 adds a harmless scope sentence at end, S15 shortened; these differences are accepted on exact v02, not verbatim claims. 25-minute planned break, safe co-parenting and chores later, no male-exclusive scientific assertion, association/experimental distinction, practical caveats and realistic ending. Prior publisher verification stands. Koo source correct name and scope. No third source needed, no title readout.
+
+## Planned visual timing
+615.1 s rounded scene totals; weighted gross action estimate 540.26 s; deducting the weighted 0.9s gaps (~15.0s) gives ~525s/615s = ~85.4%. Accepted as estimate, not final classification. Two stale row annotations conflict with revised visual notes (S07 says 22 s source hold, S09 20 s, S16 says 9:10; follow updated scene visuals: ~8 s citation holds, clock about 8:10). S19 keep story callback through CTA, brand only final 4–6s. Correct planning sheet annotations for production; no script/voice alterations.
+
+## Independent visual feasibility inspection
+- Five actual stills: needle positions, child with mother in ordinary handoff, 7:20 kitchen, optional list while listening, later clock/basket emptied. Distinct enough for feasibility; not proof all actions animated.
+- Downloaded exact sample MP4 blob 2f85617cef4fbb829c35cfebaa1e4dd730e54098; local git hash matches. ffprobe: 5.200s, 1920x1080, 24fps, audio stream effectively silent (mean/max -91 dB from volumedetect). Extracted 2fps frame sequence: needle on record first, then crossfade to raised position, test subtitle A B. This is a two-state change with scene crossfade, not a fully articulated lift/character reaction; accept feasibility. Never count an extended static pose as action solely because label animates. Remove test subtitle A B, avoid superfluous header NEEDLE UP. LIST NEXT. in final unless needed.
+- Minor proof limitations: record presented as upright disc with needle near center label rather than actual horizontal turntable; laundry blocks float, Jonah's feet cross tabletop plane, car shape abstract, basket sometimes floats/no chair. Treat as render-time fixes below, not another proof gate.
+
+## Required initial-render visual fixes (no new voice or preview cycle)
+1. S01/S04/S14/S15/S18: one recognizable horizontal turntable with a top/oblique close-up, platter/black groove and tonearm actually touching playable groove (not center label), separate raised position, same sleeve/coffee-ring cue, record state changes; object movement or genuine cut state progression. Use close inserts/varied framing, not repeated identical seated figure 30s. No copyrighted music. 
+2. S03/S13/S16: place basket on actual chair/table or floor, establish consistent room depth. Show folded clothing stacks physically supported on same table, full-to-empty basket progressive inserts, Jonah BEHIND table with feet on floor, not standing on or through tabletop. 8:10 clock. Avoid turning completion into reward montage.
+3. S02 safe handoff: distinguish car in driveway (simple wheels/outline), daughter beside mother, ordinary wave/door closes. Avoid on-screen "SAFE HANDOFF" editorial slogan if action makes it obvious; small fictional marker only as needed.
+4. S14 fridge and record props should not overlap (sleeve currently partly hidden by giant fridge); make scale coherent, labels legible at 360p; separate close shots. S05 sorting mail S10 changing review/playlist S12 optional lists should show actual object alterations rather than headline cards. S07/S09 bright approximately eight-second attribution cards and appropriate illustrated scope; avoid fake study visuals. Caption gold/white, independent layer across transitions.
+5. Final QC report: actual contiguous shot ledger (start/end/category/reason; no gaps or static figures under slogans counted), actual >=50% strict action, aim >=60%; stable frames for opening, safe handoff, studies and scope, actual needle down/up, list left on fridge, before/after laundry, callback and CTA. Return final contact sheet, exact narration timeline JSON, chapters, duration/hash/size, credit delta and Mac delivery/decode report. Note any shortcomings honestly. No unnecessary revoice.
+Packaging: REST FEELS WRONG preferred, no copyright song visuals/lyrics; Shorts standalone and no Part N. Prior source citations and caveats in description. No upload, scheduling or changes to existing titles.
+
+VERDICT READY to voice exact v02 once and render internally. Proof clears feasibility, final video QA still required.
