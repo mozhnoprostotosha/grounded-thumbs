@@ -1,0 +1,19 @@
+# Episodes #2–#10 — Shorts cut list (internal packaging only)
+
+Cut two standalone vertical Shorts per episode (18 total), from latest accepted Mac masters 70–78.mp4. No TTS. The times below derive from repo narration timelines of approved audio; #8 scene boundaries only, validate first/last syllables on Mac. Any later visual-only revisions retain original audio timeline. Cut on sentence boundaries; leave 0.1–0.2s breathing room if needed, never cut a word. Reframe 9:16 with key props and gold captions mobile-readable; use first-second large hook overlay (not a voiced title); never use 'Part N', no intro logo, no added claims. If necessary use a short text context marker at top (FICTIONAL STORY; not an actual person). Keep qualifications, reciprocal perspective and safety intact; don't sensationalize. End on payoff, optionally end with tiny channel/related-video cue, no need to add voice. No uploads or scheduling. Send vertical contact sheets plus final filenames/duration and captions for approval.
+
+| Episode / Mac master | Clip A source in–out (sec) | First-second hook / working Short title | Clip B source in–out (sec) | First-second hook / working Short title |
+|---|---|---|---|---|
+| #2 Friendship / 70 | 186.75–245.00 | BOTH WAIT FOR A TEXT / Why Both Friends Stay Quiet | 410.32–433.58 | PICK A DAY / Stop Saying 'We Should Hang Out' |
+| #3 Arguments / 71 | 352.30–377.24 | SAY THIS BEFORE YOU SHUT DOWN / How to Explain You're Getting Defensive | 383.85–404.38 then 455.41–475.86 (two clean excerpts, no title read; add brief visual PAUSE → RETURN transition) | DON'T JUST WALK AWAY / A Pause Needs a Return |
+| #4 Work identity / 72 | 106.96–133.89 | PRIDE OR SELF-WORTH? / When Your Job Becomes Your Worth | 415.90–437.68 | WHO ARE YOU OFF THE CLOCK? / A Three-Question Role Inventory |
+| #5 Dad proud / 73 | 91.45–117.13 | HE CARED. YOU STILL NEEDED WORDS. / Two Things Can Be True About Your Dad | 393.28–421.24 | IF IT'S SAFE, ASK / Asking Dad for the Words You Needed |
+| #6 Asking help / 74 | 137.64–171.82 (keep research caveat) | ASKING FEELS RISKIER THAN IT IS / What Research Says About Asking for Help | 372.06–418.65 (keep request exit + no) | MAKE ROOM FOR NO / How to Ask for Help Without Pressure |
+| #7 Outgrown / 75 | 154.55–192.54 | THE YEARS ARE ALREADY SPENT / When Staying Starts Costing You More | 538.34–570.98 | WHAT WILL STAYING COST NEXT? / Four Questions Before You Leave |
+| #8 Rest guilt / 76 | 311.49–342.21 (S10 start to next scene; trim final gap) | EVEN REST BECOMES WORK / When Relaxing Turns Into Another Task | 376.26–406.56 (S12 start to next scene; trim final gap) | URGENT OR UNCOMFORTABLE? / A Question When Rest Feels Wrong |
+| #9 Doctor / 77 | 0–38.50 | IT'S BEEN SIX WEEKS / The Appointment He Keeps Avoiding | 529.37–562.34 (all S17, incl. urgent-care exception) | DON'T PUT IT OFF / One Small Step Toward Getting Care |
+| #10 Fatherhood / 78 | 70.39–106.20 (verify S03 final syllable; end before S04) | HE WANTS TO GO, BUT HE STAYS / The Invite a New Dad Turns Down | 384.27–446.80 (S13–14, include both parents' time and Saturday care) | BOTH PARENTS NEED A BREAK / A Fairer Way to Share Personal Time |
+
+#3 B should preserve the spoken return-time example and responsibility; if edit feels unnatural keep 383.85–404.38 alone rather than stitching. #2 A is established 3:07–4:05. #5 B safety caveat mandatory. #9 use full approved long-video context in related link/description, retain early medical prompt and urgent-care exception, no diagnosis or sensational fear. #10 B reciprocal plan is essential; 62.5 s is fine if vertical format supports it.
+
+Source timelines checked: 13-timeline-70, 16-timeline-71, 20-timeline-72, 28-timeline-73, 29-timeline-74, 35-timeline-75, 41-rest-guilt-scene-starts + 39 script, 54-doctor-narration-timeline, 57-fatherhood-narration-timeline. Times are edit recommendations, not independent playback verification.
