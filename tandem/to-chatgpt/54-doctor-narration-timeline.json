@@ -1,0 +1,881 @@
+{
+"total": 589.8258333333331,
+"narration": [
+{
+"scene": "S01",
+"text": "Marcus has had the page open for six minutes.",
+"start": 0.0,
+"end": 2.763
+},
+{
+"scene": "S01",
+"text": "The button says book an appointment.",
+"start": 2.763,
+"end": 4.853
+},
+{
+"scene": "S01",
+"text": "His thumb is right above it, and then the screen goes dark.",
+"start": 4.853,
+"end": 8.301
+},
+{
+"scene": "S01",
+"text": "He puts the phone face down on the table and coughs into his elbow.",
+"start": 8.301,
+"end": 12.481
+},
+{
+"scene": "S01",
+"text": "He has done this before.",
+"start": 12.481,
+"end": 14.326
+},
+{
+"scene": "S01",
+"text": "The cough has been around for six weeks.",
+"start": 14.326,
+"end": 17.089
+},
+{
+"scene": "S01",
+"text": "It isn't dramatic.",
+"start": 17.089,
+"end": 18.703
+},
+{
+"scene": "S01",
+"text": "It doesn't stop him from working, driving, or telling a joke.",
+"start": 18.703,
+"end": 22.5
+},
+{
+"scene": "S01",
+"text": "It just won't leave.",
+"start": 22.5,
+"end": 24.183
+},
+{
+"scene": "S01",
+"text": "A cough lasting this long deserves medical attention.",
+"start": 24.183,
+"end": 28.038
+},
+{
+"scene": "S01",
+"text": "What makes Marcus hesitate?",
+"start": 28.038,
+"end": 30.569
+},
+{
+"scene": "S01",
+"text": "Marcus is forty-four, and this story is fictional.",
+"start": 30.569,
+"end": 33.935
+},
+{
+"scene": "S01",
+"text": "He is about to close the page and tell himself it's probably nothing.",
+"start": 33.935,
+"end": 38.498
+},
+{
+"scene": "S02",
+"text": "Elena heard the cough again this morning.",
+"start": 39.399,
+"end": 41.651
+},
+{
+"scene": "S02",
+"text": "She didn't make a speech.",
+"start": 41.651,
+"end": 43.381
+},
+{
+"scene": "S02",
+"text": "She asked, quietly, whether he had booked an appointment.",
+"start": 43.381,
+"end": 47.468
+},
+{
+"scene": "S02",
+"text": "Marcus said it was a lingering cold.",
+"start": 47.468,
+"end": 50.347
+},
+{
+"scene": "S02",
+"text": "He said everyone at the office had something like it.",
+"start": 50.347,
+"end": 53.378
+},
+{
+"scene": "S02",
+"text": "He said he'd see how it goes.",
+"start": 53.378,
+"end": 55.549
+},
+{
+"scene": "S02",
+"text": "Those were his explanations.",
+"start": 55.549,
+"end": 57.72
+},
+{
+"scene": "S02",
+"text": "None established what was causing the cough.",
+"start": 57.72,
+"end": 60.518
+},
+{
+"scene": "S02",
+"text": "She nodded, the way people do when they've decided not to push today, and handed him his keys.",
+"start": 60.518,
+"end": 67.229
+},
+{
+"scene": "S02",
+"text": "He left feeling like he'd handled it, which is a very particular feeling.",
+"start": 67.229,
+"end": 71.861
+},
+{
+"scene": "S03",
+"text": "Late that night, he does what a lot of people do.",
+"start": 72.76,
+"end": 75.628
+},
+{
+"scene": "S03",
+"text": "He runs the numbers in his head.",
+"start": 75.628,
+"end": 77.694
+},
+{
+"scene": "S03",
+"text": "If he goes, he has to take time off work.",
+"start": 77.694,
+"end": 80.98
+},
+{
+"scene": "S03",
+"text": "He has to sit in a waiting room.",
+"start": 80.98,
+"end": 82.861
+},
+{
+"scene": "S03",
+"text": "He has to describe a cough to a stranger who will probably say it's nothing, and then he'll have wasted a morning.",
+"start": 82.861,
+"end": 90.314
+},
+{
+"scene": "S03",
+"text": "If he waits, he avoids those immediate costs.",
+"start": 90.314,
+"end": 94.61
+},
+{
+"scene": "S03",
+"text": "But he doesn't know what the delay might cost his health.",
+"start": 94.61,
+"end": 97.71
+},
+{
+"scene": "S03",
+"text": "For some people the obstacles are real: an unpaid shift, an unaffordable visit, or no nearby appointment.",
+"start": 97.71,
+"end": 105.279
+},
+{
+"scene": "S03",
+"text": "Marcus has an available appointment and is still hesitating.",
+"start": 105.279,
+"end": 109.726
+},
+{
+"scene": "S04",
+"text": "The other thing about waiting is that it gets its own excuses.",
+"start": 110.626,
+"end": 113.854
+},
+{
+"scene": "S04",
+"text": "Work is busy this month.",
+"start": 113.854,
+"end": 115.676
+},
+{
+"scene": "S04",
+"text": "The cough is better on weekends.",
+"start": 115.676,
+"end": 117.813
+},
+{
+"scene": "S04",
+"text": "He doesn't want to be the guy who runs to the doctor for a tickle in his throat.",
+"start": 117.813,
+"end": 122.225
+},
+{
+"scene": "S04",
+"text": "And underneath that is a quieter thought he'd never say out loud.",
+"start": 122.225,
+"end": 126.416
+},
+{
+"scene": "S04",
+"text": "If he goes, he might hear something.",
+"start": 126.416,
+"end": 129.202
+},
+{
+"scene": "S04",
+"text": "As long as he doesn't know, he gets to keep being the person he was last month, someone who is fine.",
+"start": 129.202,
+"end": 135.959
+},
+{
+"scene": "S04",
+"text": "Not knowing feels like a kind of protection.",
+"start": 135.959,
+"end": 139.651
+},
+{
+"scene": "S04",
+"text": "It doesn't establish that he's healthy.",
+"start": 139.651,
+"end": 142.391
+},
+{
+"scene": "S05",
+"text": "It helps to look at the careful versions of the research.",
+"start": 143.291,
+"end": 146.6
+},
+{
+"scene": "S05",
+"text": "In two thousand and three, psychologists Michael Addis and James Mahalik published a paper called Men, masculinity, and the contexts of help seeking, in the journal American Psychologist.",
+"start": 146.6,
+"end": 160.241
+},
+{
+"scene": "S05",
+"text": "It's a proposed framework, not a new experiment.",
+"start": 160.241,
+"end": 163.829
+},
+{
+"scene": "S05",
+"text": "They didn't ask why men are bad at asking for help.",
+"start": 163.829,
+"end": 167.161
+},
+{
+"scene": "S05",
+"text": "They asked a better question.",
+"start": 167.161,
+"end": 168.879
+},
+{
+"scene": "S05",
+"text": "When do people seek help, and what in the situation makes it easier or harder?",
+"start": 168.879,
+"end": 174.103
+},
+{
+"scene": "S05",
+"text": "Their answer was that it depends a lot on context.",
+"start": 174.103,
+"end": 177.888
+},
+{
+"scene": "S06",
+"text": "Their framework asks how the problem is perceived, whether seeking help threatens a person's sense of independence, and how other people might respond.",
+"start": 178.789,
+"end": 187.346
+},
+{
+"scene": "S06",
+"text": "Those are possible influences, not a diagnosis of Marcus.",
+"start": 187.346,
+"end": 192.048
+},
+{
+"scene": "S06",
+"text": "Access, cost and time can matter too.",
+"start": 192.048,
+"end": 195.693
+},
+{
+"scene": "S06",
+"text": "A person can value independence and still seek medical care.",
+"start": 195.693,
+"end": 200.895
+},
+{
+"scene": "S07",
+"text": "Later that day, Theo, a coworker, mentions that he finally got his shoulder checked.",
+"start": 201.794,
+"end": 207.007
+},
+{
+"scene": "S07",
+"text": "He'd been putting it off for most of a year.",
+"start": 207.007,
+"end": 209.41
+},
+{
+"scene": "S07",
+"text": "He says it with a shrug, like it was no big deal.",
+"start": 209.41,
+"end": 212.545
+},
+{
+"scene": "S07",
+"text": "Theo says the clinician explained what they knew and what to do next.",
+"start": 212.545,
+"end": 217.224
+},
+{
+"scene": "S07",
+"text": "Marcus realizes that an appointment can give him a way forward, even if the news isn't what he hopes for.",
+"start": 217.224,
+"end": 223.818
+},
+{
+"scene": "S07",
+"text": "Marcus doesn't say any of this.",
+"start": 223.818,
+"end": 226.965
+},
+{
+"scene": "S07",
+"text": "He just says, good for you, and refills his coffee.",
+"start": 226.965,
+"end": 232.073
+},
+{
+"scene": "S08",
+"text": "Another source is a review of the literature by Paul Galdas, Francine Cheater and Paul Marshall, published in two thousand and five in the Journal of Advanced Nursing.",
+"start": 232.973,
+"end": 244.583
+},
+{
+"scene": "S08",
+"text": "They looked at studies about men and health help-seeking.",
+"start": 244.583,
+"end": 248.426
+},
+{
+"scene": "S08",
+"text": "The review identified masculine expectations, like being independent, strong, or in control, as possible barriers to seeking care.",
+"start": 248.426,
+"end": 258.12
+},
+{
+"scene": "S08",
+"text": "But the findings are mixed, and the studies have methodological limitations.",
+"start": 258.12,
+"end": 263.495
+},
+{
+"scene": "S08",
+"text": "It's a review from two thousand and five, not proof of cause, and not a current measure of how many men delay care.",
+"start": 263.495,
+"end": 271.471
+},
+{
+"scene": "S09",
+"text": "That nuance matters, because it would be easy to turn this into a slogan.",
+"start": 272.372,
+"end": 276.401
+},
+{
+"scene": "S09",
+"text": "Men don't go to the doctor.",
+"start": 276.401,
+"end": 278.281
+},
+{
+"scene": "S09",
+"text": "Some do, some don't, and the reasons differ with age, culture, job, health, and who's around.",
+"start": 278.281,
+"end": 285.491
+},
+{
+"scene": "S09",
+"text": "Plenty of men are careful and consistent about their health.",
+"start": 285.491,
+"end": 289.114
+},
+{
+"scene": "S09",
+"text": "This isn't a verdict about what men are like.",
+"start": 289.114,
+"end": 291.598
+},
+{
+"scene": "S09",
+"text": "It's about a pattern many people recognize in themselves or someone they know.",
+"start": 291.598,
+"end": 296.788
+},
+{
+"scene": "S09",
+"text": "For Marcus, the useful part is that what's holding him back looks like a decision he can approach differently.",
+"start": 296.788,
+"end": 304.23
+},
+{
+"scene": "S10",
+"text": "So that night, he tries something small.",
+"start": 305.13,
+"end": 307.742
+},
+{
+"scene": "S10",
+"text": "He doesn't promise himself he'll become a different person.",
+"start": 307.742,
+"end": 310.947
+},
+{
+"scene": "S10",
+"text": "He gets a clean sheet of paper and writes three lines.",
+"start": 310.947,
+"end": 314.372
+},
+{
+"scene": "S10",
+"text": "One, how long has this been going on.",
+"start": 314.372,
+"end": 317.529
+},
+{
+"scene": "S10",
+"text": "Six weeks.",
+"start": 317.529,
+"end": 318.992
+},
+{
+"scene": "S10",
+"text": "Two, what has changed since it started.",
+"start": 318.992,
+"end": 322.475
+},
+{
+"scene": "S10",
+"text": "Nothing, it's just still there.",
+"start": 322.475,
+"end": 324.669
+},
+{
+"scene": "S10",
+"text": "Three, what am I actually afraid of.",
+"start": 324.669,
+"end": 327.491
+},
+{
+"scene": "S10",
+"text": "He looks at the third line for a long time.",
+"start": 327.491,
+"end": 330.451
+},
+{
+"scene": "S10",
+"text": "Then he writes the honest answer.",
+"start": 330.451,
+"end": 332.692
+},
+{
+"scene": "S10",
+"text": "That they'll find something.",
+"start": 332.692,
+"end": 334.7
+},
+{
+"scene": "S10",
+"text": "And under it, in smaller letters, he writes, and then I'll know.",
+"start": 334.7,
+"end": 339.031
+},
+{
+"scene": "S10",
+"text": "He adds a note to bring any symptom notes and a list of his medications, if he has one.",
+"start": 339.031,
+"end": 344.789
+},
+{
+"scene": "S10",
+"text": "Neither is a requirement for being seen.",
+"start": 344.789,
+"end": 348.086
+},
+{
+"scene": "S11",
+"text": "He shows the paper to Elena.",
+"start": 348.987,
+"end": 350.717
+},
+{
+"scene": "S11",
+"text": "He doesn't make it a big conversation.",
+"start": 350.717,
+"end": 352.818
+},
+{
+"scene": "S11",
+"text": "He just puts it on the couch cushion between them and says he's been putting this off.",
+"start": 352.818,
+"end": 357.184
+},
+{
+"scene": "S11",
+"text": "Elena reads it twice.",
+"start": 357.184,
+"end": 359.285
+},
+{
+"scene": "S11",
+"text": "She doesn't say, I told you so.",
+"start": 359.285,
+"end": 362.071
+},
+{
+"scene": "S11",
+"text": "She doesn't say, you should have gone weeks ago.",
+"start": 362.071,
+"end": 365.206
+},
+{
+"scene": "S11",
+"text": "She asks if he wants her to sit with him while he books it.",
+"start": 365.206,
+"end": 368.875
+},
+{
+"scene": "S11",
+"text": "For Marcus, having her there makes the next step feel manageable.",
+"start": 368.875,
+"end": 373.925
+},
+{
+"scene": "S12",
+"text": "He opens the page again.",
+"start": 374.825,
+"end": 376.485
+},
+{
+"scene": "S12",
+"text": "The same page, the same button, but this time he taps it.",
+"start": 376.485,
+"end": 381.06
+},
+{
+"scene": "S12",
+"text": "The next available time is Thursday at eight forty.",
+"start": 381.06,
+"end": 384.392
+},
+{
+"scene": "S12",
+"text": "He picks it before he can think about it.",
+"start": 384.392,
+"end": 386.76
+},
+{
+"scene": "S12",
+"text": "The screen says confirmed, and nothing dramatic happens.",
+"start": 386.76,
+"end": 391.532
+},
+{
+"scene": "S12",
+"text": "No music, no weight in the room.",
+"start": 391.532,
+"end": 394.272
+},
+{
+"scene": "S12",
+"text": "He feels a little lighter, and a little sheepish, and Elena puts the kettle on.",
+"start": 394.272,
+"end": 399.206
+},
+{
+"scene": "S12",
+"text": "Booking was quick for him.",
+"start": 399.206,
+"end": 401.041
+},
+{
+"scene": "S12",
+"text": "Getting care isn't that simple for everyone.",
+"start": 401.041,
+"end": 404.036
+},
+{
+"scene": "S13",
+"text": "The waiting room is exactly as boring as he expected.",
+"start": 404.936,
+"end": 408.315
+},
+{
+"scene": "S13",
+"text": "There's a clock, a magazine rack, and a woman reading something on her phone.",
+"start": 408.315,
+"end": 413.365
+},
+{
+"scene": "S13",
+"text": "A man in his sixties is doing a crossword.",
+"start": 413.365,
+"end": 416.558
+},
+{
+"scene": "S13",
+"text": "Nobody seems to be paying attention to him.",
+"start": 416.558,
+"end": 419.344
+},
+{
+"scene": "S13",
+"text": "This room is less intimidating than he imagined.",
+"start": 419.344,
+"end": 422.827
+},
+{
+"scene": "S13",
+"text": "He picks up a magazine he doesn't read, and at eight forty-three, a nurse says his name.",
+"start": 422.827,
+"end": 429.085
+},
+{
+"scene": "S14",
+"text": "The doctor asks the same questions he wrote down.",
+"start": 429.984,
+"end": 432.794
+},
+{
+"scene": "S14",
+"text": "How long, what changed, anything else.",
+"start": 432.794,
+"end": 436.404
+},
+{
+"scene": "S14",
+"text": "Marcus has the paper in his pocket, and he's glad he does.",
+"start": 436.404,
+"end": 440.398
+},
+{
+"scene": "S14",
+"text": "She listens and reviews his history, examines him, and then explains what she would like to look into next and why.",
+"start": 440.398,
+"end": 448.049
+},
+{
+"scene": "S14",
+"text": "She doesn't say it's serious, and she doesn't say it's nothing.",
+"start": 448.049,
+"end": 451.915
+},
+{
+"scene": "S14",
+"text": "She says she'd like to know more.",
+"start": 451.915,
+"end": 454.318
+},
+{
+"scene": "S14",
+"text": "That's the honest answer, and he realizes it's the one he needed.",
+"start": 454.318,
+"end": 459.299
+},
+{
+"scene": "S14",
+"text": "Not reassurance, not a diagnosis.",
+"start": 459.299,
+"end": 462.317
+},
+{
+"scene": "S14",
+"text": "A plan with next steps and a date.",
+"start": 462.317,
+"end": 466.021
+},
+{
+"scene": "S15",
+"text": "In the car, he sits for a minute before starting the engine.",
+"start": 466.922,
+"end": 470.103
+},
+{
+"scene": "S15",
+"text": "There's a follow-up slip on the passenger seat.",
+"start": 470.103,
+"end": 472.715
+},
+{
+"scene": "S15",
+"text": "He doesn't know what the results will say.",
+"start": 472.715,
+"end": 475.084
+},
+{
+"scene": "S15",
+"text": "That hasn't changed, and it won't until the results are available.",
+"start": 475.084,
+"end": 479.031
+},
+{
+"scene": "S15",
+"text": "What has changed is that the question now has a process attached to it.",
+"start": 479.031,
+"end": 483.872
+},
+{
+"scene": "S15",
+"text": "He texts Elena, went, plan for next steps, will tell you everything.",
+"start": 483.872,
+"end": 490.153
+},
+{
+"scene": "S15",
+"text": "It's a short message, but it's the first time in weeks that he hasn't been carrying this by himself.",
+"start": 490.153,
+"end": 496.876
+},
+{
+"scene": "S16",
+"text": "This is general information, not a diagnosis.",
+"start": 497.775,
+"end": 500.805
+},
+{
+"scene": "S16",
+"text": "A cough lasting more than three weeks is a reason to contact a healthcare professional.",
+"start": 500.805,
+"end": 505.902
+},
+{
+"scene": "S16",
+"text": "Seek urgent medical help if the cough is severe or rapidly worsening, you feel very unwell, have chest pain, cough up blood, or have difficulty breathing.",
+"start": 505.902,
+"end": 517.187
+},
+{
+"scene": "S16",
+"text": "For severe breathing difficulty, possible heart attack or stroke, call your local emergency number immediately.",
+"start": 517.187,
+"end": 524.71
+},
+{
+"scene": "S16",
+"text": "You don't need to know the cause before asking for help.",
+"start": 524.71,
+"end": 528.472
+},
+{
+"scene": "S17",
+"text": "If you recognize yourself in Marcus, there's a small version of what he did.",
+"start": 529.372,
+"end": 533.621
+},
+{
+"scene": "S17",
+"text": "Write down three things.",
+"start": 533.621,
+"end": 535.502
+},
+{
+"scene": "S17",
+"text": "How long it's been going on.",
+"start": 535.502,
+"end": 537.743
+},
+{
+"scene": "S17",
+"text": "What has changed since it started.",
+"start": 537.743,
+"end": 540.309
+},
+{
+"scene": "S17",
+"text": "And what you're actually afraid of.",
+"start": 540.309,
+"end": 542.456
+},
+{
+"scene": "S17",
+"text": "If you need care, contact a clinician now rather than choosing an arbitrary future date.",
+"start": 542.456,
+"end": 548.969
+},
+{
+"scene": "S17",
+"text": "If cost or access is a barrier, ask about affordable clinics, appointment options or help arranging time off.",
+"start": 548.969,
+"end": 556.33
+},
+{
+"scene": "S17",
+"text": "You can ask someone you trust to support you.",
+"start": 556.33,
+"end": 558.954
+},
+{
+"scene": "S17",
+"text": "Don't let the exercise delay urgent care.",
+"start": 558.954,
+"end": 562.344
+},
+{
+"scene": "S18",
+"text": "Marcus's follow-up comes on Monday.",
+"start": 563.245,
+"end": 565.579
+},
+{
+"scene": "S18",
+"text": "We won't say what it showed, because the point of this story isn't the result.",
+"start": 565.579,
+"end": 570.339
+},
+{
+"scene": "S18",
+"text": "It's the Thursday morning.",
+"start": 570.339,
+"end": 572.417
+},
+{
+"scene": "S18",
+"text": "It's the moment a man stops treating not knowing as protection and starts treating it as a cost.",
+"start": 572.417,
+"end": 578.535
+},
+{
+"scene": "S18",
+"text": "You can take the next appropriate step even while you're worried.",
+"start": 578.535,
+"end": 582.111
+},
+{
+"scene": "S18",
+"text": "If this was useful, subscribe to Grounded Man.",
+"start": 582.111,
+"end": 585.362
+},
+{
+"scene": "S18",
+"text": "Understand yourself.",
+"start": 585.362,
+"end": 587.01
+},
+{
+"scene": "S18",
+"text": "Understand others.",
+"start": 587.01,
+"end": 588.926
+}
+]
+}

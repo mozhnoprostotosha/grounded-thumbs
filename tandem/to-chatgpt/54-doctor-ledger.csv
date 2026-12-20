@@ -1,0 +1,78 @@
+entry,first_sentence,start_s,end_s,category,reason
+0,0,0.0,4.85,M,state/position change or action prop (no dominant card)
+1,2,4.85,8.3,M,state/position change or action prop (no dominant card)
+2,3,8.3,14.33,M,state/position change or action prop (no dominant card)
+3,5,14.33,18.7,S,static context or person+text label
+4,7,18.7,24.18,M,state/position change or action prop (no dominant card)
+5,9,24.18,28.04,M,state/position change or action prop (no dominant card)
+6,10,28.04,30.57,S,static context or person+text label
+7,11,30.57,39.4,M,state/position change or action prop (no dominant card)
+8,13,39.4,43.38,M,state/position change or action prop (no dominant card)
+9,15,43.38,47.47,M,state/position change or action prop (no dominant card)
+10,16,47.47,55.55,M,state/position change or action prop (no dominant card)
+11,19,55.55,60.52,S,static context or person+text label
+12,21,60.52,67.23,M,state/position change or action prop (no dominant card)
+13,22,67.23,72.76,M,state/position change or action prop (no dominant card)
+14,23,72.76,77.69,M,state/position change or action prop (no dominant card)
+15,25,77.69,80.98,M,state/position change or action prop (no dominant card)
+16,26,80.98,82.86,M,state/position change or action prop (no dominant card)
+17,27,82.86,90.31,M,state/position change or action prop (no dominant card)
+18,28,90.31,94.61,S,static context or person+text label
+19,29,94.61,97.71,M,state/position change or action prop (no dominant card)
+20,30,97.71,105.28,S,static context or person+text label
+21,31,105.28,110.63,S,"person/prop with text card, not credited"
+22,32,110.63,115.68,M,state/position change or action prop (no dominant card)
+23,34,115.68,117.81,M,state/position change or action prop (no dominant card)
+24,35,117.81,122.23,M,state/position change or action prop (no dominant card)
+25,36,122.23,129.2,S,static context or person+text label
+26,38,129.2,139.65,M,state/position change or action prop (no dominant card)
+27,40,139.65,143.29,S,static context or person+text label
+28,41,143.29,163.83,C,source/guidance card
+29,44,163.83,168.88,M,state/position change or action prop (no dominant card)
+30,46,168.88,178.79,M,state/position change or action prop (no dominant card)
+31,48,178.79,195.69,M,state/position change or action prop (no dominant card)
+32,51,195.69,201.79,M,state/position change or action prop (no dominant card)
+33,52,201.79,209.41,M,state/position change or action prop (no dominant card)
+34,54,209.41,212.55,M,state/position change or action prop (no dominant card)
+35,55,212.55,223.82,M,state/position change or action prop (no dominant card)
+36,57,223.82,232.97,M,state/position change or action prop (no dominant card)
+37,59,232.97,248.43,C,source/guidance card
+38,61,248.43,272.37,M,state/position change or action prop (no dominant card)
+39,64,272.37,278.28,S,static context or person+text label
+40,66,278.28,296.79,M,state/position change or action prop (no dominant card)
+41,70,296.79,305.13,M,state/position change or action prop (no dominant card)
+42,71,305.13,310.95,M,state/position change or action prop (no dominant card)
+43,73,310.95,318.99,S,"person/prop with text card, not credited"
+44,76,318.99,324.67,S,"person/prop with text card, not credited"
+45,78,324.67,332.69,S,"person/prop with text card, not credited"
+46,81,332.69,339.03,S,"person/prop with text card, not credited"
+47,83,339.03,348.99,M,state/position change or action prop (no dominant card)
+48,85,348.99,357.18,M,state/position change or action prop (no dominant card)
+49,88,357.18,365.21,M,state/position change or action prop (no dominant card)
+50,91,365.21,374.82,M,state/position change or action prop (no dominant card)
+51,93,374.82,376.48,M,state/position change or action prop (no dominant card)
+52,94,376.48,381.06,M,state/position change or action prop (no dominant card)
+53,95,381.06,386.76,M,state/position change or action prop (no dominant card)
+54,97,386.76,394.27,M,state/position change or action prop (no dominant card)
+55,99,394.27,399.21,M,state/position change or action prop (no dominant card)
+56,100,399.21,404.94,S,static context or person+text label
+57,102,404.94,408.31,M,state/position change or action prop (no dominant card)
+58,103,408.31,413.36,M,state/position change or action prop (no dominant card)
+59,104,413.36,422.83,M,state/position change or action prop (no dominant card)
+60,107,422.83,429.98,M,state/position change or action prop (no dominant card)
+61,108,429.98,436.4,M,state/position change or action prop (no dominant card)
+62,110,436.4,440.4,M,state/position change or action prop (no dominant card)
+63,111,440.4,448.05,M,state/position change or action prop (no dominant card)
+64,112,448.05,454.32,S,static context or person+text label
+65,114,454.32,466.92,M,state/position change or action prop (no dominant card)
+66,117,466.92,470.1,M,state/position change or action prop (no dominant card)
+67,118,470.1,483.87,M,state/position change or action prop (no dominant card)
+68,122,483.87,497.78,M,state/position change or action prop (no dominant card)
+69,124,497.78,505.9,C,source/guidance card
+70,126,505.9,529.37,C,source/guidance card
+71,129,529.37,542.46,M,state/position change or action prop (no dominant card)
+72,134,542.46,556.33,M,state/position change or action prop (no dominant card)
+73,136,556.33,563.24,M,state/position change or action prop (no dominant card)
+74,138,563.24,578.53,M,state/position change or action prop (no dominant card)
+75,142,578.53,585.36,M,state/position change or action prop (no dominant card)
+76,144,585.36,589.83,C,source/guidance card
