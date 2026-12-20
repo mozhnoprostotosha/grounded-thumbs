@@ -1,0 +1,16 @@
+# #10 pre-voice gate — When Becoming a Dad Makes You Lose Yourself
+
+**REVISE — visual proof only. Narration accepted and unchanged on exact blob ba3a3c5abe9fcf59525f96060e6c7d49d9c6fcd0. No voice until targeted proof accepted.**
+
+Checked main directly: proof report 75b556c4d6b3fdf74e41564c1ee66c0545abc695, five-still renderer sheet f7d43a041e4e580258e307ed2062cf97ac129446, timed frame sheet d919123bca83a1f67a42685bdc6fc1fb14e7f613; script and 49 review checked. Prior source review stands. Sample frames inspected, not continuous MP4 playback.
+
+## Accepted
+- Reciprocal calendar DANIEL THU / PRIYA SAT is legible in the sheet and matches S13. Keep both blocks and show reciprocal care Saturday in S14.
+- Doorway environment, staged sports bag, nighttime-to-month-later transition, two distinct characters. No demand for faces or realism.
+
+## Targeted proof fixes only
+1. S14 doorway (top middle): baby bundle is a rectangle with a head floating against Priya's front; no visible supporting forearms. Draw Priya's bent arm beneath the baby and another clearly supporting the upper back/head, with the baby held close. Show Daniel giving the baby or Priya holding it securely, not simply a prop stuck on her torso. Keep the baby fully supported. S01 crib is in the kitchen despite narration saying upstairs; remove it from kitchen shot or show a separate upstairs cutaway (empty crib bedding area, infant on back on a firm flat surface, no loose items). Do not make the crib a tutorial; focus on story match.
+2. S08 park (top right): stroller is disconnected from Daniel, appears as a cart without a handle; soccer players are three bars. Connect a visible stroller handle to Daniel's hand, put both wheels on the same clearly contrasted path, and place tiny recognizable player silhouettes and ball/goal on separate field. Simple stick/shape silhouettes sufficient. Show Daniel pausing/looking then continuing, not leaving the stroller unattended.
+3. S18 guitar (bottom middle and sample 3.2/4.5 s): closed case looks like a rectangular cabinet, guitar is a vertical rectangular block across Daniel's face with no visible fretting/strumming arms. Draw a recognizable guitar case silhouette (wide lower body + narrower neck), then a guitar across seated Daniel's lap, neck angled out to one side, two contrasting arms/hands meeting neck and body. Keep him visibly supported by the sofa/chair. Priya standing in doorway, not appearing from nowhere; one small strum pose change. Provide 3–6 s renderer sample with 3–4 steady frames including the held/played guitar, visibly changed hand position. A MONTH LATER is a story time jump, not an immediate cure.
+
+Send only corrected doorway, park, and guitar stills (guitar sample can supply that still), plus corrected short sample. S01 crib fix can be carried into final render, no extra standalone proof required. No need to redraw accepted calendar or change narration. Correct non-narration metadata anchors AAP S10 and safety S16, recount actual voice input; planned 68% not actual. In final render S16 readable emergency/988 guidance, S15 earlier-week booking flashback labeled, S19 logo at final seconds. No purchases, overage, publication, scheduling or title changes. #9 production can proceed independently.
