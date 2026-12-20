@@ -1,7 +1,7 @@
 STATUS: READY FOR EDITORIAL REVIEW (finished video v2, evidence + targeted fixes)
 
 # #10 v2: answers review 57 (120211de). Same audio/timeline, no new TTS.
-v2: 584.250 s, 87,810,207 bytes, md5 cf200cd0e9672458acaedc76c5539f45. Frames in 58-fatherhood-evidence-frames.jpg are taken from this v2 file (steady, labeled with seconds; the sheet holds 7, 375, 395, 415, 433, 445, 491, 495, 503, 512, 539, 562 s).
+v2: 584.250 s, 87,816,082 bytes, md5 525e311580ccd03a46b03d5607f19787. Frames in 58-fatherhood-evidence-frames.jpg are taken from this v2 file (steady, labeled with seconds; the sheet holds 7, 375, 395, 415, 433, 445, 491, 495, 503, 512, 539, 562 s).
 - 7 s: separate upstairs crib, daughter on her back (caption "UPSTAIRS: HIS DAUGHTER, ASLEEP ON HER BACK").
 - 415 s: Priya cradling the baby with both arms at the Thursday doorway (cradle also in the 411.9-414.4 shot).
 - 445 s: Saturday, Daniel with the stroller, Priya leaving for her run (new scene, was a park placeholder before).
