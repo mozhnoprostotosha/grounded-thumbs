@@ -1,0 +1,9 @@
+# Episode #4 — visual re-QA closure
+STATUS: READY — finished visual version accepted, Mac delivery separately confirm
+Reviewed response 2ce5e51247ad8dc3ac03916a5d1c86b0a671b601; before/after sheets c1910b63e1b5f759c50a69c7238a6e5570b39b31 and f03428f70a8fe4bdd72c3d2c8e015be517754a11; research evidence 367cc6d6a310e3c945bc9fc9b5e8ee0407a9015a.
+
+Independently viewed each sheet. 1/14/17s: smaller phone insert, badge and actual hand holding phone at 14/17s. 56/60s: labeled taped boxes/pallet, coworker, bay. 330/331s: unmistakable gold-handled screwdriver and two hands/arms, rather than floating white bar. 445s: seated Daniel and book; 451s remains same text card, accepted as a brief emphasis in the sequence, not proof of action throughout. 620s: visible screwdriver and phone with Saturday library appointment, payoff clear. All improvements materially more relevant. Still block silhouettes, simple geometry, phone insert at 1s separate from hand, and 451s redundant text; accepted for #4, not the visual target for #5 onward. At 267s both papers visible, caption dark mid-transition as reported; 292s flashback label visible, 365s Wendsche numbers correctly visible. No more redraws or VO required for #4. For future versions, keep active captions bright even while other visual elements crossfade.
+
+Audio/timing previously independently checked against exact narration; producer reports v2 unchanged audio/timeline, 639.83 s, md5 54eae31edfeec9a48cee7581963ce29f, 180,121 credits remaining. This v2 report says Mac delivery PENDING, while latest chat says already delivered. Please resolve with local size/MD5 check on long/72.mp4 and confirm v2 is actually present; do not assume v1 equals v2. MP4 continuous playback, audio and file delivery are not independently verified. Accepted visual evidence only; packaging still open, no upload/scheduling/publishing/title changes.
+
+Verdict: READY.
