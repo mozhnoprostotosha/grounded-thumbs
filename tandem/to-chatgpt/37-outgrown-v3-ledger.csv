@@ -1,0 +1,150 @@
+entry,start_s,end_s,dur_s,category,reason
+0,0.0,7.55,7.55,action,people/props in setting
+1,7.55,10.26,2.72,action,people/props in setting
+2,10.26,13.28,3.02,action,people/props in setting
+3,13.28,18.86,5.57,action,people/props in setting
+4,18.86,24.58,5.73,card,source/slogan card
+5,24.58,27.75,3.17,action,people/props in setting
+6,27.75,34.12,6.36,action,people/props in setting
+7,34.12,36.81,2.69,action,people/props in setting
+8,36.81,43.26,6.45,card,source/slogan card
+9,43.26,45.4,2.14,card,source/slogan card
+10,45.4,50.28,4.88,card,source/slogan card
+11,50.28,52.47,2.18,action,people/props in setting
+12,52.47,58.94,6.48,action,people/props in setting
+13,58.94,63.38,4.43,action,people/props in setting
+14,63.38,67.05,3.67,card,source/slogan card
+15,67.05,78.1,11.05,action,people/props in setting
+16,78.1,79.67,1.57,card,source/slogan card
+17,79.67,85.41,5.74,card,source/slogan card
+18,85.41,86.97,1.56,action,people/props in setting
+19,86.97,90.54,3.58,action,people/props in setting
+20,90.54,97.19,6.65,action,people/props in setting
+21,97.19,99.03,1.83,action,people/props in setting
+22,99.03,102.63,3.6,action,object/people scene (v3 redraw)
+23,102.63,109.58,6.95,card,source/slogan card
+24,109.58,111.74,2.16,action,people/props in setting
+25,111.74,114.25,2.51,card,source/slogan card
+26,114.25,118.91,4.66,action,people/props in setting
+27,118.91,122.42,3.51,action,people/props in setting
+28,122.42,124.36,1.94,card,figure under card, not counted
+29,124.36,129.63,5.27,action,people/props in setting
+30,129.63,136.41,6.78,action,people/props in setting
+31,136.41,140.23,3.82,card,figure under card, not counted
+32,140.23,144.78,4.55,action,people/props in setting
+33,144.78,149.1,4.32,action,people/props in setting
+34,149.1,154.55,5.45,card,figure under card, not counted
+35,154.55,156.58,2.03,action,object/people scene (v3 redraw)
+36,156.58,160.93,4.35,action,object/people scene (v3 redraw)
+37,160.93,164.82,3.89,action,object/people scene (v3 redraw)
+38,164.82,167.48,2.66,action,object/people scene (v3 redraw)
+39,167.48,170.17,2.69,action,object/people scene (v3 redraw)
+40,170.17,172.88,2.7,action,object/people scene (v3 redraw)
+41,172.88,177.29,4.41,action,object/people scene (v3 redraw)
+42,177.29,183.32,6.03,action,object/people scene (v3 redraw)
+43,183.32,193.44,10.12,action,object/people scene (v3 redraw)
+44,193.44,202.04,8.6,card,source/slogan card
+45,202.04,207.0,4.96,card,source/slogan card
+46,207.0,216.04,9.04,card,source/slogan card
+47,216.04,219.12,3.08,card,source/slogan card
+48,219.12,221.93,2.81,card,figure under card, not counted
+49,221.93,229.49,7.56,action,people/props in setting
+50,229.49,235.6,6.11,card,source/slogan card
+51,235.6,242.63,7.04,card,source/slogan card
+52,242.63,246.81,4.18,card,source/slogan card
+53,246.81,250.34,3.53,card,figure under card, not counted
+54,250.34,255.09,4.75,card,source/slogan card
+55,255.09,261.65,6.56,action,people/props in setting
+56,261.65,268.84,7.19,card,figure under card, not counted
+57,268.84,271.47,2.62,action,object/people scene (v3 redraw)
+58,271.47,276.91,5.44,action,object/people scene (v3 redraw)
+59,276.91,280.14,3.23,action,object/people scene (v3 redraw)
+60,280.14,290.46,10.32,action,object/people scene (v3 redraw)
+61,290.46,298.58,8.12,action,object/people scene (v3 redraw)
+62,298.58,301.19,2.61,action,object/people scene (v3 redraw)
+63,301.19,306.42,5.22,action,object/people scene (v3 redraw)
+64,306.42,309.56,3.15,action,object/people scene (v3 redraw)
+65,309.56,313.05,3.48,action,object/people scene (v3 redraw)
+66,313.05,316.75,3.7,action,object/people scene (v3 redraw)
+67,316.75,324.37,7.62,action,object/people scene (v3 redraw)
+68,324.37,328.58,4.21,action,object/people scene (v3 redraw)
+69,328.58,330.45,1.87,card,static pose/label, not counted
+70,330.45,336.91,6.46,card,static pose/label, not counted
+71,336.91,339.79,2.88,action,object/people scene (v3 redraw)
+72,339.79,341.84,2.04,action,object/people scene (v3 redraw)
+73,341.84,346.15,4.32,action,object/people scene (v3 redraw)
+74,346.15,350.6,4.45,action,object/people scene (v3 redraw)
+75,350.6,352.1,1.5,action,object/people scene (v3 redraw)
+76,352.1,359.09,6.99,action,object/people scene (v3 redraw)
+77,359.09,362.66,3.58,action,object/people scene (v3 redraw)
+78,362.66,365.06,2.39,card,static pose/label, not counted
+79,365.06,368.65,3.59,action,object/people scene (v3 redraw)
+80,368.65,370.45,1.8,action,object/people scene (v3 redraw)
+81,370.45,375.35,4.9,action,object/people scene (v3 redraw)
+82,375.35,380.33,4.98,action,object/people scene (v3 redraw)
+83,380.33,383.1,2.77,action,object/people scene (v3 redraw)
+84,383.1,384.98,1.88,action,object/people scene (v3 redraw)
+85,384.98,390.14,5.15,action,object/people scene (v3 redraw)
+86,390.14,395.26,5.12,action,object/people scene (v3 redraw)
+87,395.26,399.52,4.26,action,object/people scene (v3 redraw)
+88,399.52,401.2,1.68,action,object/people scene (v3 redraw)
+89,401.2,406.98,5.78,action,object/people scene (v3 redraw)
+90,406.98,411.63,4.66,action,people/props in setting
+91,411.63,417.17,5.54,action,people/props in setting
+92,417.17,418.94,1.76,action,people/props in setting
+93,418.94,420.81,1.87,action,people/props in setting
+94,420.81,422.69,1.88,card,figure under card, not counted
+95,422.69,423.84,1.15,card,figure under card, not counted
+96,423.84,427.86,4.03,card,figure under card, not counted
+97,427.86,437.28,9.41,card,figure under card, not counted
+98,437.28,441.25,3.97,card,figure under card, not counted
+99,441.25,448.8,7.56,card,figure under card, not counted
+100,448.8,457.64,8.83,card,figure under card, not counted
+101,457.64,461.91,4.27,card,figure under card, not counted
+102,461.91,465.23,3.32,card,figure under card, not counted
+103,465.23,467.53,2.3,card,figure under card, not counted
+104,467.53,475.37,7.84,card,figure under card, not counted
+105,475.37,479.34,3.97,action,people/props in setting
+106,479.34,484.97,5.63,action,people/props in setting
+107,484.97,490.72,5.75,action,people/props in setting
+108,490.72,496.33,5.61,card,source/slogan card
+109,496.33,501.73,5.4,card,source/slogan card
+110,501.73,508.55,6.82,action,people/props in setting
+111,508.55,512.87,4.32,action,people/props in setting
+112,512.87,514.49,1.62,card,source/slogan card
+113,514.49,520.04,5.55,action,object/people scene (v3 redraw)
+114,520.04,523.2,3.16,card,source/slogan card
+115,523.2,527.43,4.23,action,object/people scene (v3 redraw)
+116,527.43,530.14,2.72,card,source/slogan card
+117,530.14,534.33,4.19,card,source/slogan card
+118,534.33,538.34,4.0,card,source/slogan card
+119,538.34,543.89,5.55,action,object/people scene (v3 redraw)
+120,543.89,549.21,5.33,action,object/people scene (v3 redraw)
+121,549.21,557.34,8.13,action,object/people scene (v3 redraw)
+122,557.34,560.74,3.4,action,object/people scene (v3 redraw)
+123,560.74,567.42,6.68,action,object/people scene (v3 redraw)
+124,567.42,568.8,1.38,action,object/people scene (v3 redraw)
+125,568.8,571.88,3.08,action,object/people scene (v3 redraw)
+126,571.88,575.37,3.48,card,figure under card, not counted
+127,575.37,585.19,9.82,card,figure under card, not counted
+128,585.19,590.41,5.23,card,figure under card, not counted
+129,590.41,596.45,6.04,card,figure under card, not counted
+130,596.45,602.74,6.29,card,figure under card, not counted
+131,602.74,605.78,3.04,action,object/people scene (v3 redraw)
+132,605.78,609.09,3.31,action,object/people scene (v3 redraw)
+133,609.09,611.27,2.18,card,static pose/label, not counted
+134,611.27,612.96,1.69,action,object/people scene (v3 redraw)
+135,612.96,615.33,2.37,action,people/props in setting
+136,615.33,618.5,3.17,action,people/props in setting
+137,618.5,620.41,1.9,card,source/slogan card
+138,620.41,627.78,7.38,card,source/slogan card
+139,627.78,631.8,4.02,action,people/props in setting
+140,631.8,633.43,1.62,action,object/people scene (v3 redraw)
+141,633.43,635.78,2.36,action,object/people scene (v3 redraw)
+142,635.78,639.99,4.2,action,people/props in setting
+143,639.99,643.33,3.34,action,object/people scene (v3 redraw)
+144,643.33,646.57,3.24,card,source/slogan card
+145,646.57,651.74,5.17,card,source/slogan card
+146,651.74,658.16,6.42,card,source/slogan card
+147,658.16,659.89,1.73,card,source/slogan card
+148,659.89,664.07,4.19,card,source/slogan card
