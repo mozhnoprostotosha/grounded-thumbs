@@ -1,0 +1,21 @@
+# Episode #6 finished QA — REVISE (evidence/visual QC only, no new voice)
+Reviewed report blob d5d4756c, script ed843a8f, final contact sheet and 29-timeline-74.json. Producer reports Mac file long/74.mp4. Independent QA is limited to sampled frames and timeline, not continuous playback, actual audio or local delivery.
+
+## Pass
+- All 20 scene narrations match exact approved v02 text in 134 timeline entries (599.753 s, agrees with 599.75 s MP4). 1524 words gives ~152.5 wpm. Original hook, no title readout; no text/voice changes. Some shots may not correspond one-for-one to timeline entries; no concern on count alone.
+- 1/5/9 s visible request erasure; 14 s stable setting. 140 s Flynn & Lake card legible with six direct-request studies; 215 s Brooks finding correctly restricted to suitable expert/difficult task; 245/255 s Seidler depression-only label and nuanced association. 380 s full request includes easy exit; 445 s feasible plan B; 560 s no invented need; 590 s calm CTA. Main captions generally gold/white with dark outline. The small phone insert is acceptable; no need for articulated hands.
+- Credits #6 4141, #5 4214, combined 8355; balance 171766 vs prior 180121 exactly reconciles. No need for another voice pass.
+ 
+## Targeted visual evidence and transition QC
+This sheet unusually omits both the actual rejection and the payoff (the moment someone genuinely helps), so I cannot certify those. Request four sets of final MP4 stills, no new narration:
+1. 202–210 s: bright Brooks et al. source attribution; 215 s shows finding, not author/year. 
+2. 398–418 s: exact Omar refusal and Sam's respectful reply clearly readable on the actual chat insert (not just "OMAR..." as at 395 s).
+3. 450–481 s S16: steady frame of Nina (ponytail) and Sam together at the same work surface, labels/boxes physically between them, plus 20-minute stop (clock/timer) and thanks. If current framing merely has two figures beside boxes with no evidence of joint action, revise that payoff with a close marker/label insert and changed label state, timer, and Nina leaving. No need to animate hands. Include Nina's 20-minute offer from S15, 419.55–449.46 s.
+4. 482–512 s S17: 490 s shows a solitary Sam with dim caption, whereas script calls for a friend at the bench. If that's just the opener, send steady frame with two people and two cups, conversational orientation; if there is no second person in this exchange, add one in the same existing shot. Also send S20 569–589 s frame of new apartment with remaining unpacked boxes and Sam's own label/thanks.
+5. 175 s is a known transition and not proof of a broken frame, but both foreground and actual subtitles are notably dim; 490 s caption likewise dim. Sample adjacent frames of each at ~174–178 and 489–492 s, and check continuous local playback. If captions fade below readable contrast while narration continues, fix compositing to keep the caption layer fully opaque independently of scene fades. No redo if only a deliberate between-cues caption exit and words are otherwise legible. 
+These are narrow QC gates, not a request to regenerate the whole episode. Send exact timestamps and proof; if no actual defect, close without rerender.
+
+## Packaging (not part of voice approval)
+Working title unchanged: Why Asking for Help Feels So Hard for Men. Thumbnail A I ALMOST ASKED (large stylized phone with half-erased message, man among moving boxes; expressive posture); B WHY CAN'T I ASK? (same tension, alternate composition). Gold/graphite, restrained red, small GROUNDED MAN tag. Shorts: S06–07 research + consent-safe takeaway (trim to one self-contained ~40–55s clip, retain context); S13–14 6:08–6:58 bounded request + refusal, begin immediately with request, no Part N, no coercive hook. Descriptions cite exact 3 DOIs from v02, fictional story label, general education. Group chapters: 0:00 The deleted message; 1:18 Where the fear comes from; 2:17 What the studies found; 4:40 Four kinds of ask; 5:09 How to ask; 6:33 When someone says no; 8:01 Asking for a listener; 9:04 One-week experiment. No upload/scheduling/existing-title changes.
+
+VERDICT: REVISE pending specific evidence/any narrow visual fixes above; exact narration remains READY. #7 can be drafted in parallel.
