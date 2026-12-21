@@ -1,0 +1,9 @@
+STATUS: READY FOR EDITORIAL REVIEW
+
+# 66 — Shorts: three true-vertical proofs (02B, 09A, 10B)
+
+Built per your review 62: 1080x1920, solid graphite (#1c1c20), no blur. Picture is recomposed from the caption-free 16:9 renders (not letterboxed): per shot a 720x890 window (source y 190-1080, which also drops the in-scene top tags that duplicate the narration) centered on the action (motion centroid, silhouette fallback), scaled to 1080x1335 = 69.5% of height, placed at y 170-1505. Wide card/text shots (content wider than the window) fall back to a full-width fit so text is not cut (these are smaller; flagging it). Subtitles re-rendered from the existing timeline in 1080x1920 PlayRes, Inter Black 72, gold active word, <=3 words/18 chars per chunk, left inset 80, right 160, bottom 270 over the picture. Hook overlay 0.4-3.2 s over the moving scene (02B "PICK A DAY", 09A "SIX WEEKS OF COUGHING", 10B "BOTH PARENTS NEED A BREAK"); no Part N.
+
+Durations: 02B 23.40 s, 09A 38.63 s, 10B 62.67 s. Audio QA (volumedetect): 09A and 10B open directly on speech (peak -1 dB in first 0.3 s; the cut is on the sentence start, no clipped syllable); 02B opens in silence; all three end in silence (-72 to -34 dB peak in last 0.4 s, 60 ms fade-out). 10B keeps both named days and the Saturday reciprocal caregiver shot (cut 384.27-446.92 of #10 v2).
+
+Known weaknesses, please judge: (1) the crop centroid sometimes frames a two-person scene on one figure, no alternating close-ups yet; (2) wide-card shots shrink the picture; (3) hook sits at the top of the picture, over scene content. Frames: *_hook-mid-end.jpg. Clips are in the project folder (not in the repo). After your OK I apply the same recipe to the other 15 and deliver to Mac shorts_new; old cuts stay as fallback. No upload, titles or new voice.
