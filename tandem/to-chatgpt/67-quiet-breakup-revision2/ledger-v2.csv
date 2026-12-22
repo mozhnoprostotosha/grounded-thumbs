@@ -1,0 +1,157 @@
+row,spec_key(sentence idx or seconds),start_s,end_s,dur_s,my_cat,strict_cat,what_changes_in_shot
+1,0,0.0,3.22,3.22,M,M,"Noah carries the last box toward the elevator, Marcus at the door"
+2,1,3.22,10.43,7.21,M,M,"Noah stands in the elevator doorway with the box; Marcus asks, holding the door"
+3,3,10.43,15.45,5.03,M,M,he draws the key ring out of his pocket
+4,4,15.45,16.87,1.42,M,M,"Noah steps into the elevator, key in hand"
+5,5,16.87,23.93,7.06,M,M,coat rack with two coats; Noah lifts his coat down
+6,6,23.93,26.33,2.4,S,S,static two mugs and two calm figures
+7,7,26.33,31.61,5.28,M,M,divide the books: a stack slides toward Noah
+8,8,31.61,34.89,3.27,S,S,Noah between two friends; static
+9,9,34.89,38.79,3.91,M,M,Noah turns and looks down at his own hands
+10,10,38.79,40.64,1.85,M,M,table scene opens; boxes with labels
+11,11,40.64,43.72,3.08,M,M,inventory sheet slid onto the table
+12,12,43.72,46.57,2.86,M,M,two label cards; lamp and books claimed
+13,13,46.57,52.7,6.13,M,M,boxes stacked by the door
+14,14,52.7,55.69,2.98,M,M,his hand slides the key across the table
+15,15,55.69,58.95,3.26,M,M,"roll-up storage door, the last box inside; Noah stands at the side"
+16,16,58.95,61.04,2.09,S,S,static calm table
+17,17,61.04,71.34,10.3,M,M,speech-like note appears; Elise turns away
+18,18,71.34,75.55,4.21,S,S,Noah alone; static
+19,19,75.55,78.87,3.32,M,M,"Noah walks in with coffee, clock 9:00"
+20,20,78.87,84.88,6.01,M,M,"Dev at the desk, jammed printer; Noah leans back laughing"
+21,21,84.88,90.87,5.99,M,M,he types; clock moves to noon
+22,22,90.87,94.38,3.51,M,S,clock jumps to five; same posture
+23,23,94.38,97.68,3.3,S,S,through a window: a small figure; static
+24,24,97.68,101.22,3.54,M,M,he leans toward the face-down phone
+25,25,101.22,108.82,7.6,M,S,he leans back; faint glow at the phone's edge
+26,26,108.82,111.68,2.87,M,M,he walks in pushing a cart
+27,27,111.68,116.01,4.33,M,M,he reaches toward the tea shelf
+28,28,116.01,121.31,5.29,M,S,two boxes in his hands
+29,29,121.31,123.03,1.72,M,M,"one box returned; one in hand, shelf refilled"
+30,30,123.03,125.29,2.26,S,S,close static: one box in his hand
+31,31,125.29,127.74,2.45,S,S,static; aisle empty
+32,32,127.74,130.36,2.62,M,M,he presses the box to his chest and bows
+33,33,130.36,136.98,6.61,M,M,he walks on; one box inside the cart basket
+34,34,136.98,142.66,5.69,M,M,"he stands at the machine, loads a shirt"
+35,35,142.66,151.58,8.92,M,M,he sits; drum turns; shoulders loosen
+36,36,151.58,158.42,6.84,M,M,music notes from the radio; he lifts his head
+37,37,158.42,161.31,2.89,M,M,"head drops, shoulders sag"
+38,38,161.31,167.92,6.61,M,S,drum keeps turning; he watches it
+39,39,167.92,173.33,5.41,M,M,folded shirt on the bench; he reaches toward it
+40,40,173.33,177.21,3.88,S,S,static hold
+41,41,177.21,179.87,2.66,M,M,Noah opens his laptop
+42,42,179.87,189.0,9.13,C,C,source card ~9 s (179.9-189.0)
+43,189.0,189.0,195.05,6.05,M,M,calendar fills with icons; pen marks a day
+44,44,195.05,205.2,10.15,M,S,more icons placed as the story goes
+45,45,205.2,212.8,7.6,S,S,calendar steady with caveat
+46,46,212.8,219.26,6.46,M,S,Noah faces the wall calendar with sticky notes
+47,48,219.26,227.59,8.34,M,S,he steps toward the notes with a pen
+48,50,227.59,229.23,1.64,M,M,first note crossed off
+49,51,229.23,230.74,1.51,M,M,second crossed off
+50,52,230.74,232.12,1.38,M,M,third crossed off
+51,53,232.12,234.24,2.12,M,M,fourth crossed off
+52,54,234.24,237.65,3.4,S,S,all done; static
+53,55,237.65,239.61,1.96,M,M,he steps back from the wall
+54,56,239.61,245.7,6.09,S,S,static
+55,57,245.7,247.33,1.64,M,M,he walks along the street toward the bookstore
+56,58,247.33,249.6,2.26,S,S,four-step list drawn as a routine; static
+57,59,249.6,254.95,5.35,M,M,prior Sunday marker; he steps down at the bookstore stop
+58,60,254.95,262.0,7.05,M,M,prior Sunday marker; outside the empty cafe table
+59,61,262.0,266.39,4.39,S,S,"prior Sunday marker; empty chair, static"
+60,62,266.39,270.04,3.66,M,M,he walks up to a different cafe table where two friends sit
+61,63,270.04,272.27,2.23,S,S,static street
+62,64,272.27,279.76,7.48,M,M,he sits down with them
+63,65,279.76,285.37,5.62,M,M,Noah enters the hallway; empty hooks
+64,66,285.37,295.93,10.55,C,C,source card ~10 s (285.4-295.9)
+65,67,295.93,305.6,9.67,M,S,he hangs his coat on the single hook
+66,68,305.6,308.64,3.04,S,S,static: keys already in the bowl
+67,69,308.64,315.21,6.57,M,M,he steps to the mirror and looks at himself
+68,70,315.21,319.14,3.94,M,M,incoming invitation on a phone insert
+69,71,319.14,325.1,5.96,M,M,his reply typed
+70,72,325.1,327.47,2.37,M,S,emoji added
+71,73,327.47,329.73,2.26,M,M,Dev replies
+72,74,329.73,331.83,2.1,M,M,he sets the phone down; boxes half open behind him
+73,75,331.83,335.98,4.14,M,S,imagined market crowd of couples; Noah turns from it
+74,76,335.98,339.24,3.26,M,M,he jokes; the friend smiles and walks off
+75,77,339.24,343.09,3.86,S,S,static
+76,78,343.09,348.85,5.75,M,S,door nearly closed; he watches
+77,79,348.85,353.69,4.84,M,M,Elise's message appears
+78,80,353.69,355.22,1.53,M,M,second line of her message
+79,81,355.22,359.01,3.78,M,M,his reply
+80,82,359.01,361.33,2.32,M,M,her okay
+81,83,361.33,366.8,5.47,M,M,he puts the phone down and nods
+82,84,366.8,369.78,2.98,M,M,"typing a line, then deleting"
+83,85,369.78,371.51,1.73,M,S,the draft is empty again
+84,86,371.51,376.03,4.52,M,M,Noah taps the keypad code at the storage unit; no key involved
+85,87,376.03,379.51,3.48,M,M,he lifts the box
+86,88,379.51,384.76,5.25,M,M,he carries the box out
+87,89,384.76,390.29,5.53,M,M,he tapes a label on a box
+88,90,390.29,394.07,3.78,M,S,he stops and sits up
+89,91,394.07,395.73,1.66,M,S,card HER placed
+90,92,395.73,400.83,5.1,M,S,card ROUTINE placed
+91,93,400.83,410.04,9.21,M,S,third card placed
+92,94,410.04,415.01,4.97,M,S,sticky note slid under one card
+93,95,415.01,421.47,6.46,M,S,he sits up straighter
+94,96,421.47,425.54,4.07,M,M,Dev walks in from the right with a coffee in each hand
+95,97,425.54,427.37,1.82,M,M,"coffee handoff: Dev's arm extends, Noah's arm reaches, the cup in between"
+96,98,427.37,430.63,3.26,S,S,"both holding coffee, still"
+97,99,430.63,433.45,2.82,M,M,"Noah looks down into his cup, the word FINE? floats"
+98,100,433.45,436.53,3.08,M,M,Noah lifts his head and opens a hand toward Dev
+99,101,436.53,439.97,3.45,M,M,Noah puts a hand to his chest while speaking
+100,102,439.97,442.27,2.3,M,M,"Dev leans in close, both hands on his own cup"
+101,103,442.27,445.4,3.12,M,M,Dev nods and rests a hand on Noah's shoulder
+102,104,445.4,447.94,2.54,M,M,"Noah's shoulders drop, the cup lowers"
+103,105,447.94,454.09,6.15,S,S,both walk on toward the bus stop; static hold
+104,106,454.09,458.16,4.07,M,S,"notepad close-up, pen ready"
+105,107,458.16,463.4,5.24,M,S,first line written: EVENING: WALK AT 7
+106,108,463.4,466.34,2.94,M,M,clock at 7; he picks up his coat
+107,109,466.34,470.02,3.68,M,S,second line: CALL
+108,110,470.02,474.25,4.24,M,S,third line: LOGISTICS
+109,111,474.25,476.13,1.88,S,S,complete list static
+110,112,476.13,480.87,4.74,M,M,he walks along the street at dusk
+111,113,480.87,487.77,6.9,M,M,he reaches the bus-stop corner where a friend waits
+112,114,487.77,490.1,2.32,M,M,he walks along the street toward the market
+113,115,490.1,495.38,5.28,M,S,he waits at a new bus stop
+114,116,495.38,503.41,8.03,M,M,he walks along the river past stalls
+115,117,503.41,508.21,4.8,M,M,he hands over money; vendor passes the bag
+116,118,508.21,510.74,2.53,M,M,he turns; Dev waves from a bench
+117,119,510.74,513.45,2.72,S,S,static
+118,120,513.45,521.41,7.96,M,M,he walks on toward the bench with the bag
+119,121,521.41,523.91,2.5,M,M,he slumps on the couch looking up
+120,122,523.91,525.89,1.99,M,S,tag SADNESS appears
+121,123,525.89,528.18,2.29,M,M,"he stands, goes to the window; RELIEF added"
+122,124,528.18,534.24,6.06,M,S,he stands at the window; GRIEF added
+123,125,534.24,536.42,2.18,S,S,all four tags; static
+124,126,536.42,545.18,8.75,M,S,he turns from the window; four tags
+125,127,545.18,553.84,8.66,M,S,contacts list on a phone; thumb scrolls
+126,128,553.84,557.25,3.41,C,C,safety card (exempt)
+127,129,557.25,561.65,4.39,C,C,safety card (exempt)
+128,130,561.65,565.0,3.36,M,M,he folds a shirt; the song starts
+129,131,565.0,568.96,3.96,M,M,his head tips; the shirt stops
+130,132,568.96,571.32,2.36,M,S,hands still on the shirt
+131,133,571.32,573.06,1.74,M,M,he picks up the next shirt
+132,134,573.06,577.3,4.24,M,M,he folds; question beat
+133,135,577.3,578.54,1.24,S,S,static
+134,136,578.54,585.83,7.29,M,M,"drum finishing, he stacks folded shirts"
+135,137,585.83,587.84,2.01,M,M,a search box typed and wiped
+136,138,587.84,589.34,1.5,M,S,empty message draft stays empty
+137,139,589.34,595.94,6.6,M,M,he carries the laundry bag along a rainy street
+138,140,595.94,599.46,3.52,M,M,he rides the elevator with groceries
+139,141,599.46,602.7,3.24,M,M,Noah rides the elevator with a grocery bag
+140,602.7,602.7,605.7,3.0,M,M,close-up: hand turns the ring with the new blue key
+141,605.7,605.7,608.6,2.9,M,M,elevator doors open; Noah steps out toward Marcus
+142,142,608.6,611.59,2.98,M,M,Noah walks out toward Marcus on the street
+143,143,611.59,616.58,4.99,M,M,"Marcus asks, hand out; Noah listens"
+144,144,616.58,619.11,2.53,M,M,"Noah shrugs, both hands open, saying MIXED"
+145,145,619.11,621.57,2.46,M,M,they start walking together
+146,146,621.57,623.78,2.21,S,S,static
+147,147,623.78,627.0,3.22,M,M,they walk side by side toward the stop
+148,627.0,627.0,630.0,3.0,M,M,"they walk farther, smaller"
+149,630.0,630.0,633.62,3.62,M,M,they walk away along the street
+150,148,633.62,637.81,4.19,M,S,two figures walk in
+151,149,637.81,641.75,3.94,C,C,recap card 1 (counted as card)
+152,150,641.75,646.78,5.04,C,C,recap card 2 (counted as card)
+153,151,646.78,655.34,8.56,C,C,recap card 3 (counted as card)
+154,152,655.34,659.49,4.14,M,M,two figures walk along the street
+155,153,659.49,663.14,3.66,M,S,they keep walking away
+156,154,663.14,670.56,7.41,C,C,"brand card, last seconds"
