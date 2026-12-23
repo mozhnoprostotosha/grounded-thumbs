@@ -7,24 +7,24 @@ Per clip: frames in `69-frames/NNX_frames.jpg` (first = 0.05 s, 8 intermediate, 
 
 | clip | duration | size | md5[:12] |
 |---|---|---|---|
-| 02A | 58.40 s | 5.9 MB | bac28c396519 |
-| 02B | 22.87 s | 2.5 MB | 6e19127c95ce |
-| 03A | 24.90 s | 2.6 MB | e38de49b8c35 |
-| 03B | 19.63 s | 3.5 MB | 0d0229e49788 |
-| 04A | 27.03 s | 0.9 MB | adba717498da |
-| 04B | 21.87 s | 1.2 MB | 4e7dedff1675 |
-| 05A | 25.80 s | 1.9 MB | 8834813f8ca0 |
-| 05B | 28.03 s | 2.3 MB | da7b30704535 |
-| 06A | 34.27 s | 1.7 MB | 1e1d9901c877 |
-| 06B | 46.07 s | 3.1 MB | 76c3c28e9ef5 |
-| 07A | 38.10 s | 2.9 MB | ebc55064b931 |
-| 07B | 32.80 s | 2.6 MB | 378898d35a5d |
-| 08A | 30.80 s | 2.5 MB | 767b6f56d10b |
-| 08B | 30.43 s | 3.0 MB | 7f7e4946149c |
-| 09A | 28.17 s | 6.0 MB | 4b21cfdeeb71 |
-| 09B | 33.07 s | 4.5 MB | 4baa3d2582f6 |
-| 10A | 35.90 s | 2.1 MB | a36fdc6a1b5c |
-| 10B | 62.60 s | 10.0 MB | a8a169ed7963 |
+| 02A | 58.40 s | 5.9 MB | cad8cf5c67b1 |
+| 02B | 22.87 s | 2.5 MB | f9e360c49734 |
+| 03A | 24.90 s | 2.6 MB | 46d17f644be9 |
+| 03B | 19.63 s | 3.5 MB | dd22d41fb840 |
+| 04A | 27.03 s | 0.9 MB | 3f0342f7ba61 |
+| 04B | 21.87 s | 1.2 MB | 56d88fd499d2 |
+| 05A | 25.80 s | 1.9 MB | a16b1b4ff140 |
+| 05B | 28.03 s | 2.3 MB | 6f6127a4849e |
+| 06A | 34.27 s | 1.7 MB | d54c6135c808 |
+| 06B | 46.07 s | 3.1 MB | e487e891c607 |
+| 07A | 38.10 s | 2.9 MB | 7f8c7f59dd56 |
+| 07B | 32.80 s | 2.6 MB | 3cd7aa6dc0f7 |
+| 08A | 30.80 s | 2.5 MB | 23117fc8a35a |
+| 08B | 30.43 s | 3.0 MB | 5e99867c689d |
+| 09A | 28.17 s | 6.0 MB | 28ff4c0505b5 |
+| 09B | 33.07 s | 4.5 MB | 6ddf61f86d3e |
+| 10A | 35.90 s | 2.1 MB | 9ae52b2719bf |
+| 10B | 62.60 s | 10.0 MB | 030b30daaefa |
 
 Honest notes / known weaknesses:
 1. Scenes where meaning needs the full width (text cards inside the picture, two people far apart) use a full-width fit: the picture strip is about 27-30% of frame height (07B, 03B, 02A message scenes). Narrow scenes use a person-centred panel. If you want these bigger, say which clips; I can crop tighter per shot manually.
@@ -39,3 +39,6 @@ Old letterboxed cuts stay on the Mac as fallback.
 - Subtitle sync: median offset of subtitle chunk start vs ASR word start between -0.16 and +0.23 s per clip; spread p10/p90 about -0.5/+0.5 s, worst 03A p10 -1.2 s. Captions come from sentence timing, not forced alignment: expect small drift, no clip is off by seconds.
 - Endings of 07B, 09A, 05A, 02B, 04B had a non-silent tail; a 0.45 s fade-out was applied to audio only after the last word (video copied). Last words re-checked by ASR, intact. Hashes above updated.
 - NOT verifiable by machine: voice naturalness, odd intonation, breaths, and whether any pronunciation sounds wrong. A human listening pass is still needed before publishing.
+
+## Subtitle re-sync 2026-12-23
+Captions on all 18 clips were rebuilt from the recognised word times (script words aligned to ASR words; numerals and unmatched words interpolated between neighbours), replacing the proportional per-sentence estimates. Video re-encoded from the same picture source, audio stream copied unchanged. Before: median offset within +-0.25 s but individual words up to 1.2 s off (03A). After: each highlighted word starts at its ASR start time (ASR accuracy itself is about +-0.1-0.2 s); spot-checked on 03A frames. Hashes in the table above are the final ones.
