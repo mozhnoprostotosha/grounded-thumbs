@@ -4,7 +4,7 @@ STATUS: READY FOR EDITORIAL REVIEW
 
 Assignment: item 3 of 43-next-topics-proposal. Original script; fictional Mateo/Ryan/Lucia; no two-men couples; claims limited to passive-use and upward-comparison findings with an explicit limits scene (S12). Catalogue overlap check to do: #1 (feel behind in 30s) is close; angle here is the feed mechanism and passive vs active use. Not yet voiced; no proof/ledger yet.
 
-Sources (leads; please verify exact titles/DOIs): (1) Festinger, L. (1954). A theory of social comparison processes. Human Relations, 7(2), 117-140 (S02). (2) Verduyn, P., et al. (2015). Passive Facebook usage undermines affective well-being. Journal of Experimental Psychology: General, 144(2), 480-488 (S04). (3) Vogel, E. A., Rose, J. P., Roberts, L. R., & Eckles, K. (2014). Social comparison, social media, and self-esteem. Psychology of Popular Media Culture, 3(4), 206-222 (S08). Please verify exact details.
+Sources (leads; please verify exact titles/DOIs): (1) Festinger, L. (1954). A theory of social comparison processes. Human Relations, 7(2), 117-140, https://doi.org/10.1177/001872675400700202 (S02). VERIFIED via Crossref. (2) Verduyn, P., Lee, D. S., Park, J., Shablack, H., Orvell, A., Bayer, J., Ybarra, O., Jonides, J., & Kross, E. (2015). Passive Facebook usage undermines affective well-being: Experimental and longitudinal evidence. JEP: General, 144(2), 480-488, https://doi.org/10.1037/xge0000057 (S04). VERIFIED via Crossref + PubMed abstract (PMID 25706656). (3) Vogel, E. A., Rose, J. P., Roberts, L. R., & Eckles, K. (2014). Social comparison, social media, and self-esteem. Psychology of Popular Media Culture, 3(4), 206-222, https://doi.org/10.1037/ppm0000047 (S08). Existence/citation VERIFIED via Crossref; abstract was not retrievable here, so S08 claims are hedged and ChatGPT should confirm them against the full text (Study 1 correlational, Study 2 experimental per a secondary course page). 
 
 ## Narration + visual notes (scene IDs S01-S14)
 
@@ -23,10 +23,10 @@ Here's the core problem, and it's simple. On a screen, you see other people's hi
 
 At work the next morning, his coworker Ryan shows him vacation photos. Mateo says, looks amazing, and means it. Then he spends the next hour quietly doing math in his head: how much that trip must have cost, how long it's been since his last real vacation, how he keeps saying someday. None of this is Ryan's fault. Comparison can sneak in even when you're happy for someone. Both feelings can be true at once: genuine happiness for them, and a sting about yourself.
 
-### S04 (556 chars)
+### S04 (596 chars)
 **Visual:** Source card, bright, about 9 seconds: card reading VERDUYN ET AL., 2015, JOURNAL OF EXPERIMENTAL PSYCHOLOGY: GENERAL; beneath it two plain icons, an eye and a hand, no graph.
 
-Researchers have tried to separate how we use social media from how it affects us. In twenty fifteen, Philippe Verduyn and colleagues published studies in the Journal of Experimental Psychology: General about Facebook use. They reported that passive use, meaning scrolling and looking without interacting, was linked with lower affective well-being, partly through feelings of envy. Active use, like messaging and posting, did not show the same pattern. These were specific studies on a specific platform, so they are a clue and not a verdict on every app.
+Researchers have tried to separate how we use social media from how it affects us. In twenty fifteen, Philippe Verduyn and colleagues published studies in the Journal of Experimental Psychology: General about Facebook use. In a lab experiment and a field study, they reported that passive use, meaning scrolling and looking without interacting, led to declines in affective well-being, and that it did so by increasing envy. The link held even after they accounted for active use and face-to-face contact. These were two studies on one platform, so they are a clue and not a verdict on every app.
 
 ### S05 (430 chars)
 **Visual:** Park bench at lunch: Mateo eating a sandwich with the phone face down beside him; a runner passes; a pigeon; his hand hovering over the phone, then retreating.
@@ -43,10 +43,10 @@ At home, he tries a small experiment. On paper he writes down one post he envied
 
 He decides to measure himself against his own earlier self. He starts jogging three mornings a week, slowly. A runner ahead of him is much faster, and a month ago that would have bothered him. Now he just checks his own times. Twelve minutes, then eleven and a half. Comparison isn't always the enemy. Looking at someone ahead of you can be useful when it shows what's possible, as long as it motivates action instead of shame.
 
-### S08 (576 chars)
+### S08 (527 chars)
 **Visual:** Source card, bright, about 8 seconds: card reading VOGEL ET AL., 2014, PSYCHOLOGY OF POPULAR MEDIA CULTURE with a tiny icon of an arrow pointing up and an arrow pointing down.
 
-There's also research on the direction of comparison. In twenty fourteen, Erin Vogel and colleagues published studies in Psychology of Popular Media Culture. They reported that people who spent more time on social media tended to report lower self-esteem, and that exposure to upward comparisons, to people seen as better off, was linked to lower self-evaluation in their experiments. Again, these are correlational and experimental findings in particular groups. They don't prove that scrolling always harms you. They're one reason to pay attention to how you feel afterward.
+There's also research on the direction of comparison. In twenty fourteen, Erin Vogel and colleagues published studies in Psychology of Popular Media Culture. They studied Facebook use. Their first study was correlational, and their second was an experiment, and the authors argue that comparing yourself to people who seem better off can lower self-esteem. These were studies of particular groups, mostly students. They don't prove that scrolling always harms you. They're one reason to pay attention to how you feel afterward.
 
 ### S09 (413 chars)
 **Visual:** Phone settings screen close-up: a toggle for a daily time limit; Mateo's thumb setting it to thirty minutes; a small bar showing weekly usage; no real app logos.
@@ -79,4 +79,4 @@ Back to midnight. Mateo plugs his phone in across the room instead of beside the
 So here are three things to try. First, notice how you feel after scrolling, not just during. Second, remember you're looking at highlights, not whole lives. Third, choose one real thing today that belongs only to you, even if it's small. If you've felt behind lately, you're not broken, and you're not alone. If this was useful, subscribe to Grounded Man for more everyday talk about what's really going on in a man's head.
 
 
-Total narration chars: 6383
+Total narration chars: 6374

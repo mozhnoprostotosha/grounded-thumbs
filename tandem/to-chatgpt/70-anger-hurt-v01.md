@@ -4,7 +4,7 @@ STATUS: READY FOR EDITORIAL REVIEW
 
 Assignment: item 6 of 43-next-topics-proposal. Original script; fictional Caleb/Jess/Raj/Dana; no two-men couples; claims limited to irritability as one possible expression of distress, with an explicit limits scene (S12) and a harm/help boundary. Not yet voiced; no proof/ledger yet. Catalogue overlap check to do: #4 (shut down in arguments), #11 (quiet after breakup).
 
-Sources (leads; please verify exact titles/DOIs): (1) Martin, L. A., Neighbors, H. W., & Griffith, D. M. (2013). The experience of symptoms of depression in men vs women: analysis of the National Comorbidity Survey Replication. JAMA Psychiatry, 70(10), 1100-1106 (S05). (2) optional second lead: Möller-Leimkühler, A. M. (2002). Barriers to help-seeking by men: a review of sociocultural and clinical literature. Journal of Affective Disorders, 71, 1-9.
+Sources (leads; please verify exact titles/DOIs): (1) Martin, L. A., Neighbors, H. W., & Griffith, D. M. (2013). The experience of symptoms of depression in men vs women: analysis of the National Comorbidity Survey Replication. JAMA Psychiatry, 70(10), 1100-1106, https://doi.org/10.1001/jamapsychiatry.2013.1985 (S05). VERIFIED 2026-12-23 via Crossref + PubMed abstract (PMID 23986338): men reported higher rates of anger attacks/aggression, substance abuse, risk taking; with alternative plus traditional symptoms combined, depression prevalence was equal (30.6% vs 33.3%). Single-source scene; second source lead dropped as unverified (Möller-Leimkühler 2002 could not be confirmed here).
 
 ## Narration + visual notes (scene IDs S01-S16)
 
@@ -28,10 +28,10 @@ After dinner, Caleb says he needs air and drives around the block. He ends up pa
 
 At work the next day, Raj stops by his desk and says, tough break on the promotion. Caleb answers, it's fine, in a flat voice, then goes back to an email he's writing. The draft is sharp, almost cruel. He reads it twice and deletes the worst line. That's a good moment, and it's worth noticing. Pausing before sending doesn't make the anger go away, but it buys time. And time is what lets a man ask what he's actually feeling, instead of only what he wants to hit.
 
-### S05 (571 chars)
+### S05 (686 chars)
 **Visual:** Source card, bright, about 9 seconds: title card listing the source and its limits; a small calendar-less card with three plain words: ANGER, COVER, HURT; no chart.
 
-Researchers have looked at how men and women show distress differently. In twenty thirteen, Lisa Martin and colleagues published a study in the journal JAMA Psychiatry on depression symptoms in a large national sample. Along with sadness, they included symptoms such as anger attacks, irritability, and risk taking, and they reported that men were more likely to report some of these. It's a survey study, so it can't tell us what any one man feels, and it doesn't say anger always means depression. It does suggest that irritability can be part of how distress shows up.
+Researchers have looked at how men and women show distress differently. In twenty thirteen, Lisa Martin and colleagues published a study in the journal JAMA Psychiatry on how men and women report depression symptoms. Using data from a national mental health survey, they looked at symptoms beyond the usual list, and they reported that men were more likely than women to report anger attacks or aggression, substance abuse, and risk taking. It's a survey study, and other researchers have debated how to read it, so it can't tell us what any one man feels, and it doesn't say anger always means depression. It is one reason researchers take seriously that distress can show up as anger.
 
 ### S06 (495 chars)
 **Visual:** Hallway at home: Caleb outside the bathroom door, Jess inside brushing teeth, the door half open; a framed photo; his hand lifting to knock, then dropping.
@@ -89,4 +89,4 @@ So here's the main idea. When a man is angry, there may be something under it, a
 If you want one thing to try, use this sentence: I'm angry, and I think I'm also, and then fill in the blank. Hurt, embarrassed, scared, tired. You don't have to say it to anyone yet. Just say it to yourself first. If a feeling is too heavy to carry alone, a doctor, a counselor, or a crisis line in your country can help. And if this video made sense to you, subscribe to Grounded Man for more everyday talk about what's really going on under the surface.
 
 
-Total narration chars: 7739
+Total narration chars: 7854
